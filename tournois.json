@@ -1,0 +1,136 @@
+[
+ {
+  "n": "Solo Ranked Cups",
+  "h": 210,
+  "f": "Solo",
+  "dates": [
+   "2027-01-04",
+   "2027-01-11",
+   "2027-01-18",
+   "2027-01-25",
+   "2027-02-01",
+   "2027-02-08",
+   "2027-02-15",
+   "2027-02-22"
+  ],
+  "o": 1
+ },
+ {
+  "n": "Trios Ranked Cups",
+  "h": 275,
+  "f": "Trio",
+  "dates": [
+   "2027-01-09",
+   "2027-01-16",
+   "2027-01-23",
+   "2027-01-30",
+   "2027-02-06",
+   "2027-02-13",
+   "2027-02-20",
+   "2027-02-27"
+  ],
+  "o": 1
+ },
+ {
+  "n": "Reload Championship Q1",
+  "h": 12,
+  "f": "Duo",
+  "dates": [
+   "2027-01-16"
+  ],
+  "o": 1,
+  "txt": "16 au 31 janvier"
+ },
+ {
+  "n": "Championnat du monde Q1",
+  "h": 44,
+  "f": "FNCS",
+  "dates": [
+   "2027-02-13"
+  ],
+  "o": 1,
+  "txt": "13 au 28 février"
+ },
+ {
+  "n": "Reload Showcase LAN",
+  "h": 340,
+  "f": "Reload",
+  "dates": [
+   "2027-03-13"
+  ],
+  "o": 1,
+  "txt": "13 et 14 mars"
+ },
+ {
+  "n": "Reload Championship Q2",
+  "h": 20,
+  "f": "Reload",
+  "dates": [
+   "2027-04-24"
+  ],
+  "o": 1,
+  "txt": "24 avril au 9 mai"
+ },
+ {
+  "n": "Mondial Showcase LAN",
+  "h": 48,
+  "f": "FNCS",
+  "dates": [
+   "2027-05-22"
+  ],
+  "o": 1,
+  "txt": "22 et 23 mai"
+ },
+ {
+  "n": "Myke Winter Rivals",
+  "h": 195,
+  "f": "2v2 Realistic",
+  "dates": [
+   "2026-12-22"
+  ],
+  "o": 0,
+  "txt": "22 décembre au 3 janvier",
+  "cash": "16 000 $",
+  "end": "2027-01-03"
+ },
+ {
+  "n": "HyperX Series",
+  "h": 0,
+  "f": "Trio",
+  "dates": [],
+  "o": 0,
+  "txt": "Fin 2026 à début janvier, à vérifier"
+ },
+ {
+  "n": "SUJA Trios Cup",
+  "h": 130,
+  "f": "Trio",
+  "dates": [],
+  "o": 0,
+  "txt": "Fin 2026 à début janvier, à vérifier"
+ },
+ {
+  "n": "Madrid In Game",
+  "h": 355,
+  "f": "Trio",
+  "dates": [],
+  "o": 0,
+  "txt": "Fin 2026 à début janvier, à vérifier"
+ },
+ {
+  "n": "K13 Cup",
+  "h": 290,
+  "f": "Solo",
+  "dates": [],
+  "o": 0,
+  "txt": "Fin 2026 à début janvier, à vérifier"
+ },
+ {
+  "n": "Jacob Cup Last Chance",
+  "h": 160,
+  "f": "Pologne uniquement",
+  "dates": [],
+  "o": 0,
+  "txt": "Fin 2026 à début janvier, à vérifier"
+ }
+]
