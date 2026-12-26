@@ -46,7 +46,10 @@ h2 .ic{background:#e3b7501f;border:1px solid #e3b75066;border-radius:9px;padding
 #tabs [aria-pressed=true] .ic{fill:var(--or);filter:drop-shadow(0 0 6px #e3b75099)}
 .cta{display:flex;justify-content:space-between;background:var(--card);color:var(--or);border:1px solid var(--or);border-radius:12px;box-shadow:none}
 .pic{display:block;width:100%;height:auto}
-</style></head><body><main><h1>FN <i>Tournament</i></h1><div id="view"></div></main>
+</style><link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<meta name="theme-color" content="#08070a">
+</head><body><main><h1>FN <i>Tournament</i></h1><div id="view"></div></main>
 <nav id="tabs" aria-label="Sections"></nav>
 <script>
 const I={"home": "<svg class=\"ic\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M3 11 12 3l9 8v10h-6v-6H9v6H3z\"/></svg>", "cup": "<svg class=\"ic\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M7 3h10v6a5 5 0 0 1-10 0zM11 14h2v4h3v3H8v-3h3zM3 5h3v2H5q0 3 2 4v2Q3 11 3 7zm15 0h3v2q0 4-4 6v-2q2-1 2-4h-1z\"/></svg>", "cal": "<svg class=\"ic\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M6 2h2v3h8V2h2v3h3v16H3V5h3zM5 10v9h14v-9zm2 2h4v4H7z\"/></svg>", "crown": "<svg class=\"ic\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"m3 7 5 4 4-7 4 7 5-4-2 11H5zM5 19h14v2H5z\"/></svg>", "star": "<svg class=\"ic\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"m12 2 2.5 7.500L22 12l-7.500 2.500L12 22l-2.500-7.500L2 12l7.500-2.500z\"/></svg>", "clock": "<svg class=\"ic\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm-1 5h2v4.600l3.500 2-1 1.700-4.500-2.600z\"/></svg>", "bolt": "<svg class=\"ic\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M14 2 4 14h6l-1 8 11-13h-7z\"/></svg>", "gift": "<svg class=\"ic\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M3 8h8V6q-4 1-4-2 3-3 5 1 2-4 5-1 0 3-4 2v2h8v4H3zm1 6h7v8H4zm9 0h7v8h-7z\"/></svg>"};
@@ -73,6 +76,7 @@ function draw(){
 }
 document.onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.tab){tab=b.dataset.tab;scrollTo(0,0)}if(b.dataset.cat)cat=b.dataset.cat;draw()};
 const load=()=>fetch('tournois.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{T=j;try{localStorage.setItem('fnt',JSON.stringify(j))}catch(e){}draw()}).catch(()=>{try{T=JSON.parse(localStorage.getItem('fnt'))||T}catch(e){}draw()});
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js');
 draw();load();setInterval(load,36e5);
 </script>
 </body></html>
